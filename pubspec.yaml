@@ -1,0 +1,49 @@
+name: instalando1                         # No afecta en nada mas que el nombre del archivo, no el nombre de la app, igual no me atrevo a tocarlo
+description: "A new Flutter project."
+# Impide que se publique en pub.dev (repositorio público de paquetes).
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  # Versión del SDK de Dart (NUNCA LO CAMBIES, LO ACTUALIZE UNA VEZ Y T0DO PETÓ)
+  sdk: ^3.13.4
+
+# Lista de paquetes que usas en el main.dart.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8                 # Íconos de estilo iOS (Cupertino) para usar en la interfaz.
+  permission_handler: ^13.0.1             # Permite pedir permisos al telefono (Bluetooth, ubicación, cámara, etc.).
+  mobile_scanner: ^7.0.0                  # Escáner de códigos QR
+  url_launcher: ^6.3.2                    # Permite abrir enlaces en el navegador.
+  flutter_bluetooth_serial_plus: ^0.5.6   # Permite la comunicación Bluetooth clásico
+  vyuh_node_flow: ^0.32.0                 # Da la plantilla para los espacios de trabajo con nodos y cables
+  audioplayers: ^6.1.0                    # Reproduce sonidos
+  shared_preferences: ^2.3.2              # Guarda datos en el dispositivo (osea que no se borre t0do al cerrar la app)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4         # Ayuda a crear el logo de la app
+
+flutter:
+  uses-material-design: true
+
+  # Carpetas de imágenes que usa la app.
+  assets:
+    - assets/components/actuators/
+    - assets/components/sensors/
+    - assets/components/other/
+    - assets/icon/
+    - 
+flutter_launcher_icons:                   # T0do lo referente al logo de la app
+  android: true
+  ios: true
+  image_path: "assets/icon/logo.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/icon/logo.png"
